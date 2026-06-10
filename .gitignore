@@ -1,0 +1,12 @@
+__pycache__/
+*.pkl
+*.pt
+*.h5
+*.zip
+*.csv
+datasets/
+node_modules/
+dist/
+build/
+.env
+venv/
